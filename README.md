@@ -9,7 +9,7 @@
   <img src="1792419249112.1792568932399.publer.com.gif" width="280" alt="RoamRate Demo GIF">
 </p>
 
-## ✨ Key Features
+##  Key Features
 
 * **⚡ 1-Tap Overlay Dialog:** Tap the home screen widget to trigger a translucent conversion card with an auto-focused numeric keyboard. Zero launch latency.
 * **📲 Jetpack Glance Home Widget:** Minimalist, dynamic Material 3 widget displaying your active currency pair and live exchange rates directly on your home screen.
@@ -30,7 +30,7 @@
 
 ---
 
-## 🏗️ Architecture & Tech Stack
+##  Architecture & Tech Stack
 ```
 ┌─────────────────────────────────────────────────────────────┐
 │                      Exchange Rate API                      │
@@ -61,7 +61,7 @@
 
 ---
 
-## 🚀 Quick Setup & Installation
+##  Quick Setup & Installation
 
 ### Option 1: Install APK (For Users)
 
