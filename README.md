@@ -114,7 +114,7 @@ Contributions are welcome! If you'd like to improve the UI, add new features, or
 
 ## 📄 License
 
-Distributed under the MIT License. See LICENSE for more information.
+Licensed under the PolyForm Noncommercial License 1.0.0. Commercial use is strictly prohibited.
 
 ---
 
